@@ -1,0 +1,37 @@
+[
+  {
+    "id": "e8920546-b7d4-4374-b6c6-d31c1066780c",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  },
+  {
+    "id": "a992bee3-110f-41dd-9105-0fcec1e0c6d5",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  },
+  {
+    "id": "3faaf304-ac66-488e-9d02-e931c1f8b15a",
+    "title": "Hello",
+    "artist": "Adele",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  },
+  {
+    "id": "b1474ad1-8f20-4111-ac04-cce35b19ad77",
+    "title": "Yesterday",
+    "artist": "Beatles",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  },
+  {
+    "id": "111f5b0b-d6e7-4465-aead-11aac233a632",
+    "title": "Heroes",
+    "artist": "Bowie",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  }
+]

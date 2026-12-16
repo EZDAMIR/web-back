@@ -1,0 +1,42 @@
+[
+  {
+    "id": "0f05f4d9-f711-4418-8648-15462d1be4ad",
+    "title": "Fair",
+    "city": "Astana",
+    "date": "2027-01-01",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  },
+  {
+    "id": "cfc4e62f-8469-42b1-8d00-eff197655570",
+    "title": "Concert",
+    "city": "Almaty",
+    "date": "2027-01-02",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  },
+  {
+    "id": "22c2b0a3-1a9f-4248-bad4-1ad65c623b94",
+    "title": "Meetup",
+    "city": "Semey",
+    "date": "2027-01-03",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  },
+  {
+    "id": "dd6440ec-35f3-4f13-a94c-b339cc07575d",
+    "title": "Race",
+    "city": "Astana",
+    "date": "2027-01-04",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  },
+  {
+    "id": "1c151e9a-20b4-4003-aefa-1c5290c6127c",
+    "title": "Exhibition",
+    "city": "Aktau",
+    "date": "2027-01-05",
+    "createdAt": "2026-12-15T10:16:48.114Z",
+    "updatedAt": "2026-12-15T10:16:48.114Z"
+  }
+]

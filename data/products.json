@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ca37a30f-6063-4c1b-8f8d-bc7e875bcfd2",
+    "name": "Pen",
+    "category": "Stationery",
+    "price": 1,
+    "createdAt": "2026-12-15T10:16:48.113Z",
+    "updatedAt": "2026-12-15T10:16:48.113Z"
+  },
+  {
+    "id": "5797a3b2-17bc-45a7-9e1d-a7842f5d141e",
+    "name": "Book",
+    "category": "Stationery",
+    "price": 2,
+    "createdAt": "2026-12-15T10:16:48.113Z",
+    "updatedAt": "2026-12-15T10:16:48.113Z"
+  },
+  {
+    "id": "275e072b-c3fd-4cbc-97e5-e413cb31f562",
+    "name": "Tea",
+    "category": "Drinks",
+    "price": 3,
+    "createdAt": "2026-12-15T10:16:48.113Z",
+    "updatedAt": "2026-12-15T10:16:48.113Z"
+  },
+  {
+    "id": "d2a57316-86b6-45b6-99db-d89836a9277a",
+    "name": "Pear",
+    "category": "Fruit",
+    "price": 4,
+    "createdAt": "2026-12-15T10:16:48.113Z",
+    "updatedAt": "2026-12-15T10:16:48.113Z"
+  },
+  {
+    "id": "588a4332-ef51-48ae-b537-90f500e881f8",
+    "name": "Milk",
+    "category": "Dairy",
+    "price": 5,
+    "createdAt": "2026-12-15T10:16:48.113Z",
+    "updatedAt": "2026-12-15T10:16:48.113Z"
+  }
+]

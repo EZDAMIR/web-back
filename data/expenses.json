@@ -1,0 +1,42 @@
+[
+  {
+    "id": "f75ace26-81e2-4653-8b2e-7d015c0fa8f1",
+    "description": "Lunch",
+    "category": "Food",
+    "amount": 10,
+    "createdAt": "2026-12-15T10:16:48.115Z",
+    "updatedAt": "2026-12-15T10:16:48.115Z"
+  },
+  {
+    "id": "ab0941cc-1678-4b96-a37c-bb35fd912246",
+    "description": "Taxi",
+    "category": "Travel",
+    "amount": 11,
+    "createdAt": "2026-12-15T10:16:48.115Z",
+    "updatedAt": "2026-12-15T10:16:48.115Z"
+  },
+  {
+    "id": "09db5fc1-4bcd-4559-ae24-133cf168f7bd",
+    "description": "Dinner",
+    "category": "Food",
+    "amount": 12,
+    "createdAt": "2026-12-15T10:16:48.115Z",
+    "updatedAt": "2026-12-15T10:16:48.115Z"
+  },
+  {
+    "id": "19cbd6e1-846c-4540-8d11-9185d862e989",
+    "description": "Bus",
+    "category": "Travel",
+    "amount": 13,
+    "createdAt": "2026-12-15T10:16:48.115Z",
+    "updatedAt": "2026-12-15T10:16:48.115Z"
+  },
+  {
+    "id": "584e0e80-c782-4e5a-b174-69902717a6a4",
+    "description": "Rent",
+    "category": "Housing",
+    "amount": 14,
+    "createdAt": "2026-12-15T10:16:48.115Z",
+    "updatedAt": "2026-12-15T10:16:48.115Z"
+  }
+]
