@@ -1,6 +1,6 @@
 {
   "info": {
-    "name": "Assignment 1 - tasks",
+    "name": "Assignment 1 - products",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -10,7 +10,7 @@
     },
     {
       "key": "id",
-      "value": "c633daf2-8559-46aa-b86c-40c39df796ba"
+      "value": "ca37a30f-6063-4c1b-8f8d-bc7e875bcfd2"
     }
   ],
   "item": [
@@ -37,7 +37,7 @@
       "name": "Filter",
       "request": {
         "method": "GET",
-        "url": "{{base}}/api/tasks?status=TODO",
+        "url": "{{base}}/api/products?category=STATIONERY",
         "header": []
       },
       "event": [
@@ -56,7 +56,7 @@
       "name": "Create",
       "request": {
         "method": "POST",
-        "url": "{{base}}/api/tasks",
+        "url": "{{base}}/api/products",
         "header": [
           {
             "key": "Content-Type",
@@ -65,7 +65,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\"title\": \"Submit\", \"status\": \"in-progress\"}"
+          "raw": "{\"name\": \"Milk\", \"category\": \"Dairy\", \"price\": 5}"
         }
       },
       "event": [
@@ -85,7 +85,7 @@
       "name": "Get one",
       "request": {
         "method": "GET",
-        "url": "{{base}}/api/tasks/{{id}}",
+        "url": "{{base}}/api/products/{{id}}",
         "header": []
       },
       "event": [
@@ -104,7 +104,7 @@
       "name": "Replace",
       "request": {
         "method": "PUT",
-        "url": "{{base}}/api/tasks/{{id}}",
+        "url": "{{base}}/api/products/{{id}}",
         "header": [
           {
             "key": "Content-Type",
@@ -113,7 +113,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\"title\": \"Example\", \"status\": \"in-progress\"}"
+          "raw": "{\"name\": \"Example\", \"category\": \"Dairy\", \"price\": 5}"
         }
       },
       "event": [
@@ -132,7 +132,7 @@
       "name": "Update",
       "request": {
         "method": "PATCH",
-        "url": "{{base}}/api/tasks/{{id}}",
+        "url": "{{base}}/api/products/{{id}}",
         "header": [
           {
             "key": "Content-Type",
@@ -141,7 +141,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\"title\": \"Updated\"}"
+          "raw": "{\"name\": \"Updated\"}"
         }
       },
       "event": [
@@ -160,7 +160,7 @@
       "name": "Delete",
       "request": {
         "method": "DELETE",
-        "url": "{{base}}/api/tasks/{{id}}",
+        "url": "{{base}}/api/products/{{id}}",
         "header": []
       },
       "event": [
@@ -179,7 +179,7 @@
       "name": "Invalid JSON",
       "request": {
         "method": "POST",
-        "url": "{{base}}/api/tasks",
+        "url": "{{base}}/api/products",
         "header": [
           {
             "key": "Content-Type",
@@ -207,7 +207,7 @@
       "name": "Validation error",
       "request": {
         "method": "POST",
-        "url": "{{base}}/api/tasks",
+        "url": "{{base}}/api/products",
         "header": [
           {
             "key": "Content-Type",
@@ -235,7 +235,7 @@
       "name": "Missing record",
       "request": {
         "method": "GET",
-        "url": "{{base}}/api/tasks/missing",
+        "url": "{{base}}/api/products/missing",
         "header": []
       },
       "event": [
@@ -254,7 +254,7 @@
       "name": "Unsupported method",
       "request": {
         "method": "DELETE",
-        "url": "{{base}}/api/tasks",
+        "url": "{{base}}/api/products",
         "header": []
       },
       "event": [

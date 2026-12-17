@@ -2,12 +2,16 @@ import { join } from 'node:path';
 import { JsonFileStorage } from './JsonFileStorage.js';
 import { RequestError, sendJson } from './JsonHttp.js';
 import { RecordHandlers } from './RecordHandlers.js';
-import { variant, resource, filterField, validate } from './ResourceValidation.js';
+import { validateProduct } from './ProductValidation.js';
+
+const variant = 4;
+const resource = 'products';
+const filterField = 'category';
 
 const collectionPath = '/api/' + resource;
 const itemPath = collectionPath + '/:id';
 const storage = new JsonFileStorage(join(import.meta.dirname, '..', 'data', resource + '.json'));
-const handlers = new RecordHandlers(storage, collectionPath, filterField, validate);
+const handlers = new RecordHandlers(storage, collectionPath, filterField, validateProduct);
 
 function showInformation(response) {
   sendJson(response, 200, {
