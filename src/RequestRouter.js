@@ -10,6 +10,7 @@ const filterField = 'category';
 
 const collectionPath = '/api/' + resource;
 const itemPath = collectionPath + '/:id';
+// Resolve the data file relative to this module so the path works from any working directory.
 const storage = new JsonFileStorage(join(import.meta.dirname, '..', 'data', resource + '.json'));
 const handlers = new RecordHandlers(storage, collectionPath, filterField, validateProduct);
 
@@ -44,6 +45,7 @@ export async function routeRequest(request, response, url) {
       POST: () => handlers.createRecord(request, response)
     };
   } else {
+    // An item URL must have exactly one path segment after the collection path.
     const id = path.slice(collectionPath.length + 1);
     if (!path.startsWith(collectionPath + '/') || !id || id.includes('/')) {
       throw new RequestError(404, 'Route not found');
@@ -56,6 +58,7 @@ export async function routeRequest(request, response, url) {
     };
   }
 
+  // For a recognized path, report which methods the client can use.
   if (!Object.hasOwn(routes, request.method)) {
     response.setHeader('Allow', Object.keys(routes).join(', '));
     throw new RequestError(405, 'Method not allowed');

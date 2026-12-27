@@ -4,8 +4,10 @@ export function validateProduct(body, partial = false) {
   const product = {};
   const errors = [];
 
+  // Copy only supported fields so clients cannot set the ID or timestamps.
   for (const field of ['name', 'category', 'price', 'inStock']) {
     if (!Object.hasOwn(body, field)) {
+      // PATCH can omit any field. POST and PUT can omit only inStock.
       if (!partial && field !== 'inStock') {
         errors.push(field + ' is required');
       }
@@ -27,6 +29,7 @@ export function validateProduct(body, partial = false) {
     product[field] = value;
   }
 
+  // Send all validation errors together so the client can fix them in one attempt.
   if (errors.length > 0) {
     throw new RequestError(400, 'Validation failed', errors);
   }

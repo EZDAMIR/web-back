@@ -20,6 +20,7 @@ export class JsonFileStorage {
       }
       await mkdir(dirname(this.filePath), { recursive: true });
       try {
+        // Create an empty file on first use. The wx flag protects a file created by another request.
         await writeFile(this.filePath, '[]\n', { flag: 'wx' });
         return [];
       } catch (creationError) {
@@ -33,6 +34,7 @@ export class JsonFileStorage {
 
   async writeAll(records) {
     const temporaryPath = this.filePath + '.tmp';
+    // Replace the data file only after the new JSON has been fully written.
     await writeFile(temporaryPath, JSON.stringify(records, null, 2) + '\n');
     await rename(temporaryPath, this.filePath);
   }

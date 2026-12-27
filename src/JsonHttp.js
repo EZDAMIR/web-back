@@ -9,6 +9,7 @@ export class RequestError extends Error {
 export async function readJsonObject(request) {
   request.setEncoding('utf8');
   let text = '';
+  // The HTTP body arrives as a stream, so collect every chunk before parsing it.
   for await (const chunk of request) {
     text += chunk;
   }
@@ -20,6 +21,7 @@ export async function readJsonObject(request) {
     throw new RequestError(400, 'Invalid JSON');
   }
 
+  // Product fields must come from a JSON object.
   if (body === null || typeof body !== 'object' || Array.isArray(body)) {
     throw new RequestError(400, 'Expected a JSON object');
   }

@@ -21,6 +21,7 @@ export class RecordHandlers {
     let records = await this.storage.readAll();
     const filter = searchParameters.get(this.filterField);
     if (filter !== null) {
+      // Match the full category name regardless of letter case.
       const value = filter.toLowerCase();
       records = records.filter(record => record[this.filterField]?.toLowerCase() === value);
     }
@@ -37,6 +38,7 @@ export class RecordHandlers {
     const timestamp = new Date().toISOString();
     const record = { id: randomUUID(), ...fields, createdAt: timestamp, updatedAt: timestamp };
     await this.storage.changeRecords(records => records.push(record));
+    // Location gives the client the URL of the newly created record.
     response.setHeader('Location', this.resourcePath + '/' + record.id);
     sendJson(response, 201, { data: record });
   }
@@ -48,7 +50,9 @@ export class RecordHandlers {
     const fields = this.validate(await readJsonObject(request), partial);
 
     const updated = await this.storage.changeRecords(records => {
+      // Look up the record again inside the write queue to use its latest state.
       const current = findRecord(records, id);
+      // PATCH keeps omitted fields. PUT replaces product fields but preserves the ID and creation time.
       const base = partial ? current : { id, createdAt: current.createdAt };
       const replacement = { ...base, ...fields, updatedAt: new Date().toISOString() };
       records[records.indexOf(current)] = replacement;

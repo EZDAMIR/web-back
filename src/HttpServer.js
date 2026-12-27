@@ -4,6 +4,7 @@ import { routeRequest } from './RequestRouter.js';
 
 const server = createServer(async (request, response) => {
   const startedAt = Date.now();
+  // Log the final status and elapsed time after the response has been sent.
   response.on('finish', () => {
     const timestamp = new Date(startedAt).toISOString();
     const duration = Date.now() - startedAt;
@@ -11,9 +12,11 @@ const server = createServer(async (request, response) => {
   });
 
   try {
+    // Node provides a relative request URL, so URL parsing needs a base.
     const url = new URL(request.url, 'http://localhost');
     await routeRequest(request, response, url);
   } catch (error) {
+    // Return expected request errors to the client and keep unexpected details in the server log.
     if (error instanceof RequestError) {
       const { status, message, details } = error;
       sendJson(response, status, { error: { status, message, details } });
